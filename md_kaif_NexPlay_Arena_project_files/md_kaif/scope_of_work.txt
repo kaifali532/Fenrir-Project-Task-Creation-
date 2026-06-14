@@ -1,0 +1,47 @@
+NexPlay Arena Online Gaming Website - Scope of Work
+
+In Scope
+1. Build a complete responsive online gaming website for NexPlay Arena.
+2. Create a dark neon gaming visual style with original branding and layout.
+3. Include a sticky navigation bar with links to Home, Games, Tournaments, Leaderboard, Community, and Contact.
+4. Create a hero section with NexPlay Arena title, gaming-focused tagline, CTA buttons, animated cards, and premium background effects.
+5. Create a Featured Games section with at least 6 game cards, category tags, rating/status labels, hover effects, and call-to-action buttons.
+6. Create a Live Arenas section showing active match rooms, player counts, region/status labels, and join buttons.
+7. Create a Tournaments section with upcoming tournament cards, prize pool, date, status, and registration button.
+8. Create a Leaderboard section with at least 10 ranked players or teams, score, win rate, rank badge, and visual highlight for top 3.
+9. Create a Community / News section with announcements, patch notes, event posts, and featured community content.
+10. Create an About / Platform Features section explaining matchmaking, tournaments, player profiles, squad rooms, and anti-cheat or fair play features.
+11. Create a Contact / Join section with a working front-end form state for name, email, gamer tag, inquiry type, and message.
+12. Create a footer with brand text, quick links, social links/placeholders, and copyright text.
+13. Add smooth scroll, button hover states, card hover states, section reveal animations, and loading or transition polish.
+14. Add responsive layouts for desktop, tablet, and mobile.
+15. Ensure the site can run locally using clear setup instructions.
+16. Use clean, organized source code and reusable components where possible.
+
+Design Requirements
+- Theme: futuristic online gaming / esports arena.
+- Colors: dark background, neon cyan, electric purple, magenta/red accent, white text, and muted grey surfaces.
+- Typography: bold display font for headings, clean sans-serif for body, mono/tech style for small labels.
+- UI: glassmorphism or dark card surfaces, glowing borders, animated accents, readable contrast, and clear hierarchy.
+- Layout: modern landing-page flow with strong sections and consistent spacing.
+
+Technical Requirements
+- The website should be browser-ready and easy to run locally.
+- React/Vite, Next.js, or clean HTML/CSS/JavaScript is acceptable unless otherwise agreed.
+- No backend login is required.
+- Contact form may use front-end validation and a simulated success state.
+- Data for games, tournaments, leaderboard, and news may be stored in local JSON or component arrays.
+
+Not in Scope
+- Real money betting, gambling, or payment processing.
+- Real multiplayer game development.
+- Real user authentication unless separately requested.
+- Real-time backend matchmaking unless separately requested.
+- Copying the exact INK Industries or Hollow Veil content, text, screenshots, or visual identity.
+
+Final Deliverables Expected From Seller
+- Complete source code.
+- Working browser build or deployment link.
+- Setup / run instructions.
+- All static assets used.
+- Short QA checklist confirming rubric compliance.

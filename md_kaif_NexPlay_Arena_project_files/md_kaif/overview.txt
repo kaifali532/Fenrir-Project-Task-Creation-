@@ -1,0 +1,29 @@
+NexPlay Arena Online Gaming Website
+
+Project Objective
+Create a polished, responsive online gaming website for NexPlay Arena. The website should feel like a premium esports and gaming hub where users can discover featured games, view live arenas, join tournaments, browse leaderboards, read community updates, and contact the platform.
+
+The design should be original for NexPlay Arena, while taking general inspiration from the supplied reference materials: strong game-focused visual identity, animated interface elements, premium landing experience, clear navigation, responsive layouts, and measurable quality checks. Do not copy the exact names, visuals, characters, layouts, or text from the reference project.
+
+Target Users
+- Casual gamers looking for online matches and events.
+- Competitive players interested in tournaments and rankings.
+- Gaming communities and teams looking for an arena-style platform.
+- Visitors who want a modern, visually impressive gaming website.
+
+Required Website Sections
+1. Home / Hero section
+2. Featured Games section
+3. Live Arenas / Match Rooms section
+4. Tournaments section
+5. Leaderboard section
+6. Community / News section
+7. About / Platform Features section
+8. Contact / Join section
+9. Footer
+
+Primary Experience
+The website opens with a cinematic gaming hero section, bold NexPlay Arena branding, clear calls to action, animated UI cards, and a dark neon visual style. Users can scroll through all sections, use the top navigation, and interact with cards, buttons, tabs, leaderboard rows, tournament cards, and contact form states.
+
+Expected Final Result
+A complete, browser-ready online gaming website that looks professional, modern, responsive, and aligned with the NexPlay Arena theme.

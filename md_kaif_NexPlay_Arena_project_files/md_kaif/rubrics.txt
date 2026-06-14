@@ -1,0 +1,51 @@
+NexPlay Arena Online Gaming Website Rubrics:
+
+1. The submission contains one root project folder named NexPlay_Arena_Website.
+
+2. The submitted source code opens without missing critical files.
+
+3. The website runs locally using the provided setup instructions.
+
+4. The final delivery includes setup or run instructions.
+
+5. The website includes NexPlay Arena branding in the hero or navigation area.
+
+6. The website uses original NexPlay Arena text instead of copying the INK Industries reference text.
+
+7. The website includes a clearly visible navigation menu.
+
+8. The navigation includes links for Home, Games, Tournaments, Leaderboard, Community, and Contact.
+
+9. Navigation links scroll or route to the correct website sections.
+
+10. The website includes a Home or Hero section.
+
+11. The hero section contains a clear main headline.
+
+12. The hero section contains a short descriptive subheading.
+
+13. The hero section contains at least two call-to-action buttons.
+
+14. The hero section includes a gaming-themed visual element.
+
+15. The website includes a Featured Games section with at least 6 game cards.
+
+16. Featured game cards include clickable user actions.
+
+17. The website includes a Live Arenas or Match Rooms section with at least 4 room cards.
+
+18. Live Arenas or Match Rooms cards include join or view actions.
+
+19. The website includes a Tournaments section with at least 4 tournament cards.
+
+20. Tournament cards include visible date or schedule information.
+
+21. The website includes a Leaderboard section with at least 10 ranked players or teams.
+
+22. Leaderboard rows include rank, player or team name, and score.
+
+23. The website includes a Community or News section with at least 3 update cards.
+
+24. The website includes a Contact or Join form with name, email, gamer tag, inquiry type, and message fields.
+
+25. The website does not include gambling, betting, real-money wagering, required real login, or required backend services.
